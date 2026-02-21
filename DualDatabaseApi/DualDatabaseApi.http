@@ -1,0 +1,6 @@
+@DualDatabaseApi_HostAddress = http://localhost:5043
+
+GET {{DualDatabaseApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

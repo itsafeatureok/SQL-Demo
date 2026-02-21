@@ -1,0 +1,31 @@
+# Build outputs
+**/bin/
+**/obj/
+*.user
+
+# NuGet
+*.nupkg
+**/packages/
+!**/packages/build/
+.nuget/
+
+# Visual Studio
+.vs/
+*.suo
+*.userprefs
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# .NET local tools
+.config/
+
+# dotnet ef migrations lock
+*.lock.json
+
+# User secrets
+appsettings.*.json
+!appsettings.Development.json
